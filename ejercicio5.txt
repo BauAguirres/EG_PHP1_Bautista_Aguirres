@@ -1,0 +1,9 @@
+El código lleva la cuenta de visitas guardándola en "contador.dat"
+ 
+
+1. Abre contador.dat en modo lectura ("r") y lee el número actual con "fread".
+2. Cierra el archivo.
+3. Lo vuelve a abrir en modo escritura ("w"), que borra el contenido anterior.
+4. Le suma 1 a la cuenta ($cont = $cont + 1).
+5. Guarda el nuevo valor con "fwrite" y cierra.
+6. Muestra el total de visitas en pantalla.

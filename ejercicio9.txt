@@ -1,0 +1,38 @@
+
+
+La función `comprobar_nombre_usuario` valida que el nombre tenga **entre 3 y 20 caracteres** y que use **solo letras, números, `-` y `_`**. Devuelve `true` si es válido y `false` si no, mostrando un mensaje en cada caso.
+ 
+Script de prueba:
+
+<?php
+function comprobar_nombre_usuario($nombre_usuario){
+    // compruebo que el tamaño del string sea válido
+    if (strlen($nombre_usuario) < 3 || strlen($nombre_usuario) > 20){
+        echo $nombre_usuario . " no es válido<br>";
+        return false;
+    }
+    // compruebo que los caracteres sean los permitidos
+    $permitidos = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_";
+    for ($i = 0; $i < strlen($nombre_usuario); $i++){
+        if (strpos($permitidos, substr($nombre_usuario, $i, 1)) === false){
+            echo $nombre_usuario . " no es válido<br>";
+            return false;
+        }
+    }
+    echo $nombre_usuario . " es válido<br>";
+    return true;
+}
+ 
+// Pruebas
+comprobar_nombre_usuario("ab");                // muy corto -> no válido
+comprobar_nombre_usuario("user_dev");          // válido
+comprobar_nombre_usuario("user@123");          // tiene @ -> no válido
+comprobar_nombre_usuario("nombre-valido_99");  // válido
+?>
+ 
+Salida esperada:
+ab no es válido
+user_dev es válido
+user@123 no es válido
+
+nombre-valido_99 es válido

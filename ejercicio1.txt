@@ -1,0 +1,44 @@
+ 
+Variables y su tipo:
+- `$a = TRUE`: boolean
+- `$b = "xyz"`: string
+- `$c = 'xyz'`: string
+- `$d = 12`: integer
+- `$i`: integer
+- `$f`, `$g`: integer
+
+
+Operadores:
+*: multiplicación
+=: asignación
++=: suma y asignación
+++: incremento, pre y post
+? :: ternario
+,: coma en el echo
+
+
+Funciones y parámetros:
+doble($i)
+gettype()
+is_int($d)
+is_string($a)
+
+
+Estructuras de control:
+dos if y un operador ternario.
+
+
+Salida por pantalla:
+1. Los cuatro gettype imprimen: boolean string string integer
+2. "is_int($d)" es true, $d = 12 + 4 = 16
+3. "is_string($a)" es false, no imprime nada
+4. "$d = $a ? ++$d : $d*3", $a es true, ++$d, $d = 17
+5. "$f = doble($d++)", entra con 17, $d pasa a 18, doble(17) = 34, $f = 34
+6. "$g = $f += 10", $f = 44 y $g = 44
+7. "echo $a, $b, $c, $d, $f, $g", 1xyzxyz184444
+
+
+Salida final:
+
+booleanstringstringinteger1xyzxyz184444
+

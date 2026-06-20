@@ -1,0 +1,5 @@
+a) Genera una tabla HTML de 5 filas por 2 columnas con celdas vacías (&nbsp;). El "for" externo arma las filas "<tr>" y el "for" interno arma las celdas "<td>" de cada fila.
+ 
+
+
+b) Es un formulario que se procesa a sí mismo. Si todavía no se envió !isset($_POST["submit"]), muestra el form pidiendo la edad. Cuando se envía, toma $_POST["age"] y muestra "Mayor de edad" si es ">= 21`", o "Menor de edad" si no. Usa $_SERVER["PHP_SELF"] para que el form se mande a la misma página.

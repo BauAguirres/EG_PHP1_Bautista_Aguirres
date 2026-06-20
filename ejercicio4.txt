@@ -1,0 +1,10 @@
+
+echo "El $flor $color \n";   // 1° echo
+include 'datos.php';
+echo "El $flor $color";     // 2° echo
+
+ 
+Primer echo: todavía no se incluyó "datos.php", así que "$flor" y "$color" no existen, se imprimen vacíos. Por lo que solo se vera: "El"
+ 
+
+Segundo echo:  el "include" ya definió las variables por lo que se imprimen los valores: El clavel blanco

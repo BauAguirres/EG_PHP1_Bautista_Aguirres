@@ -1,0 +1,8 @@
+
+
+Sí, son equivalentes. Las claves string se asignan igual en los dos casos. Lo unico que varia es el ultimo valor:
+
+- En el primero, el "4" suelto toma automáticamente el índice "0".
+- En el segundo, "$a[] = 4" también toma el índice "0".
+En ambos queda "$a[0] = 4", así que el array final es el mismo.
+ 

@@ -1,0 +1,7 @@
+a) Sí, los tres son equivalentes. Todos imprimen los números del 1 al 10: 12345678910
+
+
+b) Sí, los cuatro son equivalentes. Todos imprimen: 12345678910
+ 
+
+c) Sí, son equivalentes para los valores 0, 1 y 2: imprimen `i equals 0/1/2` según corresponda.

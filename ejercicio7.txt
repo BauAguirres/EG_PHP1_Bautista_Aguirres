@@ -1,0 +1,26 @@
+a)
+
+echo $matriz["x"];  // bar
+echo $matriz[12];   // true se imprime como 1
+
+Salida: "bar1"
+ 
+
+b)
+
+echo $matriz["unamatriz"][6];   // 5
+echo $matriz["unamatriz"][13];  // 9
+echo $matriz["unamatriz"]["a"]; // 42
+
+Salida: "5942"
+ 
+
+c)
+
+$matriz[] = 56;       // toma el índice 13 (12 + 1)
+$matriz["x"] = 42;
+unset($matriz[5]);    // borra la clave 5
+unset($matriz);       // borra el array entero
+
+Salida: Vacio. No hay ningún "echo", así que no imprime nada.
+ 
